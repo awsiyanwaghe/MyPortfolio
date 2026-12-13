@@ -7,8 +7,8 @@ const skills = [
   { name: "JavaScript", category: "languages" },
   { name: "TypeScript", category: "languages" },
   { name: "SQL", category: "languages" },
-  { name: "HTML5", category: "languages" },
-  { name: "CSS3", category: "languages" },
+  // { name: "HTML5", category: "languages" },
+  // { name: "CSS3", category: "languages" },
   { name: "Object-Oriented Programming", category: "languages" },
 
   // Frontend
@@ -36,7 +36,7 @@ const skills = [
   { name: "PostgreSQL", category: "databases" },
   { name: "MongoDB", category: "databases" },
   { name: "Firebase", category: "databases" },
-  // { name: "Supabase", category: "databases" },
+  { name: "Supabase", category: "databases" },
   { name: "Database Schema Design", category: "databases" },
   { name: "Query Optimization", category: "databases" },
 

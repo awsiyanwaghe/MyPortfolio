@@ -6,7 +6,7 @@ const experiences = [
     id: 1,
     role: "Software Developer Intern",
     company: "SNJL",
-    duration: "Mar 2025 - May 2025",
+    duration: "May 2025 - Nov 2025",
     description:
       "Spearheaded the development of a full-stack Liquor Enterprise Management System (EMS), enabling centralized accounting, sales, and inventory management across 10+ shops.",
     skills: ["React", "NodeJs", "ExpressJs", "PostgreSQL"],

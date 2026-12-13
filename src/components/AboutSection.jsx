@@ -31,7 +31,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1_DQBoaMZlwNcmA2anHym2uHEy0hDj6la/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1JByMLS1_ZBZxgk60UV5QS-uAZWber05J/view?usp=drivesdk"
                 target="_blank"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
@@ -76,6 +76,8 @@ export const AboutSection = () => {
               </div>
             </div> */}
 
+
+
             {/* Generative AI Badge Card */}
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
@@ -102,6 +104,33 @@ export const AboutSection = () => {
                 </div>
               </div>
             </div>
+
+            
+            {/* NVIDIA Certificate Card */}
+<div className="gradient-border p-6 card-hover">
+  <div className="flex items-start gap-4">
+    <div className="p-3 rounded-full bg-primary/10">
+      <Award className="h-6 w-6 text-primary" />
+    </div>
+    <div className="text-left">
+      <h4 className="font-semibold text-lg">
+        AI for All: From Basics to GenAI Practice
+      </h4>
+      <p className="text-muted-foreground">
+        Completed NVIDIA's course on AI fundamentals and hands-on
+        Generative AI practice (2026).
+      </p>
+      <a
+        href="https://drive.google.com/file/d/1akPdDVYNziBMGAWzzTqhEjewh3a2ip_L/view"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-block mt-3 text-primary hover:underline"
+      >
+        View Certificate →
+      </a>
+    </div>
+  </div>
+</div>
           </div>
         </div>
       </div>

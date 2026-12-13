@@ -160,3 +160,13 @@
   padding: 0;
   text-align: center;
 }
+.cosmic-button-outline {
+  background: transparent;
+  border: 1px solid hsl(var(--primary));
+  color: hsl(var(--primary));
+  box-shadow: none;
+}
+
+.cosmic-button-outline:hover {
+  background: hsl(var(--primary) / 0.1);
+}
